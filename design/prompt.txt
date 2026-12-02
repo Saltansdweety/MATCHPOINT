@@ -1,0 +1,1 @@
+make the designs fully functional, make sure the call to action buttons work and actually loads a new screen. after you finish, save the prototype on a functional index.html website.  You can hotlink images from the html

@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MatchPoint — Find Your Next Sports Partner</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bdeae509ed42e575===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'light-primary': '#A60729',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C92A3E',
+        'light-on-primary-container': '#FFE6E5',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#684000',
+        'light-tertiary': '#005C59',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007773',
+        'light-on-tertiary-container': '#A1FBF6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271818',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EFD4D3',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E8',
+        'light-surface-container-high': '#FEE2E1',
+        'light-surface-container-highest': '#F8DCDB',
+        'light-on-surface': '#271818',
+        'light-surface-variant': '#FFDAD9',
+        'light-on-surface-variant': '#5A4040',
+        'light-outline': '#8E706F',
+        'light-outline-variant': '#E3BEBD',
+        'light-inverse-surface': '#3D2C2C',
+        'light-inverse-on-surface': '#FFEDEC',
+        'light-inverse-primary': '#FFB3B3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B3',
+        'dark-on-primary': '#680015',
+        'dark-primary-container': '#C92A3E',
+        'dark-on-primary-container': '#FFE6E5',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#5B3800',
+        'dark-tertiary': '#7CD5D0',
+        'dark-on-tertiary': '#003735',
+        'dark-tertiary-container': '#007773',
+        'dark-on-tertiary-container': '#A1FBF6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E1010',
+        'dark-on-background': '#F8DCDB',
+        'dark-surface': '#1E1010',
+        'dark-surface-dim': '#1E1010',
+        'dark-surface-bright': '#473535',
+        'dark-surface-container-lowest': '#180B0B',
+        'dark-surface-container-low': '#271818',
+        'dark-surface-container': '#2B1C1C',
+        'dark-surface-container-high': '#362626',
+        'dark-surface-container-highest': '#423030',
+        'dark-on-surface': '#F8DCDB',
+        'dark-surface-variant': '#5A4040',
+        'dark-on-surface-variant': '#E3BEBD',
+        'dark-outline': '#AA8988',
+        'dark-outline-variant': '#5A4040',
+        'dark-inverse-surface': '#F8DCDB',
+        'dark-inverse-on-surface': '#3D2C2C',
+        'dark-inverse-primary': '#B81C34',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Lexend:wght@400;500;600;700&amp;family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. HEADER -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="#" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sports_tennis</span>
+          </span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md uppercase tracking-tight text-light-on-surface">MatchPoint</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#who-are-we" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Who are we?</a>
+          <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">How does everything work?</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border-2 border-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Sign Up</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-10 flex flex-col gap-10">
+
+      <!-- 2. SMALL INTRODUCTION + 3. CALL TO ACTION BUTTON -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 flex flex-col items-start gap-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bolt</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Skill-Matched 2v2 &amp; Rally Partners</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg uppercase tracking-tight text-light-on-surface text-balance">Never Cancel a 2v2 Match for One Missing Player</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Short on a fourth for padel or tennis? Pick your sport, city, court, and skill level to match with verified local athletes ready to play today.</p>
+
+          <!-- CALL TO ACTION BUTTON -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg uppercase tracking-wide border-2 border-light-primary hover:bg-light-primary-container hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg">Find Me a Partner</span>
+            </button>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Takes 30 seconds • Goes to quick sign-up</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded overflow-hidden border-2 border-light-on-surface bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhmXDfJIBgz96UjpyGkti3C-fhwtmagv2ss26I61F_i_Y18cy1vHE9PDKrJtZkiQC49ZTB6urDuJPHMa-9VKvyHk1W52SB9HJddPQqUC0qMALhDsNrL18Q-6CcjqbWQ3NTeBx_n-a6annnQYJc4Feiv0W8M8N35PwJLfYPJ8P0jSFjOHpRtJxRORYsmBgPjhnnRvsHKRXxCZgBw8h-P-GYeHOp46x_JdksSqSKy7k5Ip4ZHBX1rX6LutaW" alt="Four players competing in a sunlit 2v2 padel doubles match" class="w-full h-80 object-cover" data-stitch-original-src="7280ac2fc6779848===../../images/hero_padel_doubles.jpg">
+            <div class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-md tabular-nums">3/4</span>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vake Padel Court #1 • Tonight 19:30</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Needs 1 Intermediate player for 2v2</p>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary tabular-nums">0.6 KM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE MATCH BUILDER (from pirveli.jpeg) -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 lg:p-8 flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant pb-5">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg uppercase text-light-on-surface">Build Your Match Request</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Select your sport, city, preferred court, and skill tier so we only surface fair, balanced games.</p>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">128 ACTIVE PLAYERS IN TBILISI</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Choose your sport -->
+          <div class="flex flex-col gap-3">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">1. Choose your sport from the list</span>
+            <div class="flex flex-wrap gap-2.5" data-chip-group="sport">
+              <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_tennis</span>
+                <span data-design-text-token="label-lg">Padel</span>
+              </button>
+              <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" aria-pressed="false" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">sports_baseball</span>
+                <span data-design-text-token="label-lg">Tennis</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Pickleball</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Table Tennis</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Basketball 2v2</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Choose your city -->
+          <div class="flex flex-col gap-3">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">2. Choose your city</span>
+            <div class="flex flex-wrap gap-2.5" data-chip-group="city">
+              <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Tbilisi</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Kutaisi</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Batumi</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Choose your court -->
+          <div class="flex flex-col gap-2">
+            <label for="court-select" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">3. Choose your court</label>
+            <select id="court-select" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Vake Padel Arena (Chavchavadze Ave)</option>
+              <option>Mziuri Tennis &amp; Padel Club</option>
+              <option>Saburtalo Indoor Courts</option>
+              <option>Lisi Lake Sports Complex</option>
+            </select>
+          </div>
+
+          <!-- Choose your skill level -->
+          <div class="flex flex-col gap-3">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">4. Choose your skill level</span>
+            <div class="flex flex-wrap gap-2.5" data-chip-group="skill">
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Beginner</span>
+              </button>
+              <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Intermediate</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Professional</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- What are you looking for? -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end pt-2 border-t border-light-outline-variant">
+          <div class="md:col-span-9">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">5. What are you looking for?</span>
+              <input type="text" value="Missing 1 player for 2v2 padel tonight at 19:30 — intermediate pace" placeholder="Describe your match format (1v1, 2v2), time window, or partner preference" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+          <div class="md:col-span-3">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg uppercase tracking-wide border-2 border-light-primary hover:bg-light-primary-container hover:border-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Match Now</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="how-it-works" class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">MatchPoint • Skill-based 2v2 sports matchmaking across Tbilisi, Kutaisi &amp; Batumi</p>
+        <div class="flex items-center gap-6">
+          <a href="#who-are-we" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Who are we?</a>
+          <a href="#how-it-works" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">How it works</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    document.querySelectorAll('[data-chip-group] button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const group = btn.closest('[data-chip-group]');
+        group.querySelectorAll('button').forEach((sibling) => {
+          sibling.setAttribute('aria-pressed', 'false');
+          sibling.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change';
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-light-primary text-light-on-primary border-2 border-light-primary font-label text-label-lg transition-colors duration-state-change';
+      });
+    });
+  </script>
+
+
+</body></html>

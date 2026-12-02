@@ -1,0 +1,6 @@
+{
+  "name": "MatchPoint — Sports Partner & 2v2 Court Finder",
+  "description": "Skill-matched 2v2 sports partner finder and nearby court directory for padel, tennis, basketball, and conditioning across Tbilisi, Kutaisi, and Batumi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
